@@ -1,0 +1,9 @@
+{
+  "model": "08a Gradient Boosting (default)",
+  "n_features": 26,
+  "RMSE": 144.96,
+  "RMSE_sd": 40.85,
+  "MAE": 81.1,
+  "R2": 0.8448,
+  "fit_seconds": 0.84
+}

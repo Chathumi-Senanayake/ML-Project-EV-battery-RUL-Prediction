@@ -1,0 +1,9 @@
+{
+  "model": "08b Gradient Boosting (tuned)",
+  "n_features": 26,
+  "RMSE": 136.13,
+  "RMSE_sd": 38.84,
+  "MAE": 81.19,
+  "R2": 0.8604,
+  "fit_seconds": 0.6
+}
