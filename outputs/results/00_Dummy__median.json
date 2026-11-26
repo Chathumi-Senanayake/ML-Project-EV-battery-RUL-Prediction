@@ -1,0 +1,9 @@
+{
+  "model": "00 Dummy (median)",
+  "n_features": 26,
+  "RMSE": 391.12,
+  "RMSE_sd": 16.04,
+  "MAE": 287.41,
+  "R2": -0.0492,
+  "fit_seconds": 0.0
+}
