@@ -1,0 +1,11 @@
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+xgboost==3.2.0
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+notebook==7.6.5
+# only for mat_to_csv.py and metadata_to_json.py (reading the original .mat files)
+h5py

@@ -1,0 +1,10 @@
+# raw / converted dataset (about 19 GB, not suitable for GitHub)
+csv/
+*.mat
+
+# local environment and tool files
+.venv/
+.claude/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
