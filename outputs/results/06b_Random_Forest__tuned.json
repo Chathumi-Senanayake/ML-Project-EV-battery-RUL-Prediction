@@ -1,0 +1,9 @@
+{
+  "model": "06b Random Forest (tuned)",
+  "n_features": 26,
+  "RMSE": 146.65,
+  "RMSE_sd": 40.69,
+  "MAE": 82.43,
+  "R2": 0.8418,
+  "fit_seconds": 2.65
+}

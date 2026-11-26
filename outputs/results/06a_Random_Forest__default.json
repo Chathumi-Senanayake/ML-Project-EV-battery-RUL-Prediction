@@ -1,0 +1,9 @@
+{
+  "model": "06a Random Forest (default)",
+  "n_features": 26,
+  "RMSE": 167.8,
+  "RMSE_sd": 44.41,
+  "MAE": 89.4,
+  "R2": 0.796,
+  "fit_seconds": 5.03
+}
