@@ -1,0 +1,141 @@
+cell_id,battery_id,batch,cell,barcode,channel_id,policy,cycle_life,true_cycle_life,cycle_offset,n_cycles,lowest_capacity,flag_no_life,flag_not_eol,flag_too_short,flag_two_batches,keep,reason
+batch1_c00,batch1_c00,batch1,0,EL150800460514,1,3.6C(80%)-3.6C,1190.0,1852.0,0,1189,1.026,False,True,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch1_c01,batch1_c01,batch1,1,EL150800460486,2,3.6C(80%)-3.6C,1179.0,2160.0,0,1178,1.039,False,True,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch1_c02,batch1_c02,batch1,2,EL150800460623,3,3.6C(80%)-3.6C,1177.0,2237.0,0,1176,1.043,False,True,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch1_c03,batch1_c03,batch1,3,EL150800464977,5,4C(80%)-4C,1226.0,1434.0,0,1225,0.971,False,True,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch1_c04,batch1_c04,batch1,4,EL150800464865,6,4C(80%)-4C,1227.0,1709.0,0,1226,1.022,False,True,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch1_c05,batch1_c05,batch1,5,EL150800464883,7,4.4C(80%)-4.4C,1074.0,1074.0,0,1073,0.881,False,False,False,False,True,ok
+batch1_c06,batch1_c06,batch1,6,EL150800463886,10,4.8C(80%)-4.8C,636.0,636.0,0,635,0.881,False,False,False,False,True,ok
+batch1_c07,batch1_c07,batch1,7,EL150800465027,9,4.8C(80%)-4.8C,870.0,870.0,0,869,0.882,False,False,False,False,True,ok
+batch1_c08,batch1_c08,batch1,8,EL150800464898,19,5.4C(40%)-3.6C,879.0,879.0,0,878,0.97,False,True,False,False,False,never reached 0.88 Ah: cycle_life is only where the test stopped
+batch1_c09,batch1_c09,batch1,9,EL150800460468,20,5.4C(40%)-3.6C,1054.0,1054.0,0,1053,0.882,False,False,False,False,True,ok
+batch1_c10,batch1_c10,batch1,10,EL150800463980,13,5.4C(50%)-3C,906.0,906.0,0,905,0.962,False,True,False,False,False,never reached 0.88 Ah: cycle_life is only where the test stopped
+batch1_c11,batch1_c11,batch1,11,EL150800463882,14,5.4C(50%)-3C,788.0,788.0,0,787,0.882,False,False,False,False,True,ok
+batch1_c12,batch1_c12,batch1,12,EL150800460472,21,5.4C(50%)-3.6C,902.0,902.0,0,901,0.914,False,True,False,False,False,never reached 0.88 Ah: cycle_life is only where the test stopped
+batch1_c13,batch1_c13,batch1,13,EL150800460658,22,5.4C(50%)-3.6C,897.0,897.0,0,896,0.924,False,True,False,False,False,never reached 0.88 Ah: cycle_life is only where the test stopped
+batch1_c14,batch1_c14,batch1,14,EL150800463838,15,5.4C(60%)-3C,880.0,880.0,0,879,0.881,False,False,False,False,True,ok
+batch1_c15,batch1_c15,batch1,15,EL150800453113,16,5.4C(60%)-3C,719.0,719.0,0,718,0.884,False,False,False,False,True,ok
+batch1_c16,batch1_c16,batch1,16,EL150800460653,23,5.4C(60%)-3.6C,862.0,862.0,0,861,0.882,False,False,False,False,True,ok
+batch1_c17,batch1_c17,batch1,17,EL150800460522,24,5.4C(60%)-3.6C,857.0,857.0,0,856,0.884,False,False,False,False,True,ok
+batch1_c18,batch1_c18,batch1,18,EL150800453240,17,5.4C(70%)-3C,691.0,691.0,0,690,0.881,False,False,False,False,True,ok
+batch1_c19,batch1_c19,batch1,19,EL150800464881,18,5.4C(70%)-3C,788.0,788.0,0,787,0.882,False,False,False,False,True,ok
+batch1_c20,batch1_c20,batch1,20,EL150800464002,11,5.4C(80%)-5.4C,534.0,534.0,0,533,0.883,False,False,False,False,True,ok
+batch1_c21,batch1_c21,batch1,21,EL150800463871,12,5.4C(80%)-5.4C,559.0,559.0,0,558,0.883,False,False,False,False,True,ok
+batch1_c22,batch1_c22,batch1,22,EL150800460433,31,6C(30%)-3.6C,891.0,891.0,0,890,0.964,False,True,False,False,False,never reached 0.88 Ah: cycle_life is only where the test stopped
+batch1_c23,batch1_c23,batch1,23,EL150800460477,32,6C(30%)-3.6C,1014.0,1014.0,0,1013,0.882,False,False,False,False,True,ok
+batch1_c24,batch1_c24,batch1,24,EL150800460630,25,6C(40%)-3C,1017.0,1017.0,0,1016,0.881,False,False,False,False,True,ok
+batch1_c25,batch1_c25,batch1,25,EL150800460617,26,6C(40%)-3C,854.0,854.0,0,853,0.881,False,False,False,False,True,ok
+batch1_c26,batch1_c26,batch1,26,EL150800460659,33,6C(40%)-3.6C,870.0,870.0,0,869,0.882,False,False,False,False,True,ok
+batch1_c27,batch1_c27,batch1,27,EL150800463198,34,6C(40%)-3.6C,842.0,842.0,0,841,0.883,False,False,False,False,True,ok
+batch1_c28,batch1_c28,batch1,28,EL150800460507,27,6C(50%)-3C,860.0,860.0,0,859,0.881,False,False,False,False,True,ok
+batch1_c29,batch1_c29,batch1,29,EL150800460644,28,6C(50%)-3C,917.0,917.0,0,916,0.881,False,False,False,False,True,ok
+batch1_c30,batch1_c30,batch1,30,EL150800460615,35,6C(50%)-3.6C,709.0,709.0,0,708,0.882,False,False,False,False,True,ok
+batch1_c31,batch1_c31,batch1,31,EL150800460481,36,6C(50%)-3.6C,876.0,876.0,0,875,0.882,False,False,False,False,True,ok
+batch1_c32,batch1_c32,batch1,32,EL150800460640,29,6C(60%)-3C,731.0,731.0,0,730,0.881,False,False,False,False,True,ok
+batch1_c33,batch1_c33,batch1,33,EL150800460436,30,6C(60%)-3C,757.0,757.0,0,756,0.881,False,False,False,False,True,ok
+batch1_c34,batch1_c34,batch1,34,EL150800460525,39,7C(30%)-3.6C,742.0,742.0,0,741,0.884,False,False,False,False,True,ok
+batch1_c35,batch1_c35,batch1,35,EL150800460622,40,7C(30%)-3.6C,703.0,703.0,0,702,0.882,False,False,False,False,True,ok
+batch1_c36,batch1_c36,batch1,36,EL150800460506,37,7C(40%)-3C,704.0,704.0,0,703,0.883,False,False,False,False,True,ok
+batch1_c37,batch1_c37,batch1,37,EL150800460601,38,7C(40%)-3C,648.0,648.0,0,647,0.885,False,False,False,False,True,ok
+batch1_c38,batch1_c38,batch1,38,EL150800453773,41,7C(40%)-3.6C,617.0,617.0,0,616,0.882,False,False,False,False,True,ok
+batch1_c39,batch1_c39,batch1,39,EL150800460642,42,7C(40%)-3.6C,625.0,625.0,0,624,0.881,False,False,False,False,True,ok
+batch1_c40,batch1_c40,batch1,40,EL150800463229,43,8C(15%)-3.6C,966.0,966.0,0,965,0.882,False,False,False,False,True,ok
+batch1_c41,batch1_c41,batch1,41,EL150800460647,44,8C(15%)-3.6C,1051.0,1051.0,0,1050,0.883,False,False,False,False,True,ok
+batch1_c42,batch1_c42,batch1,42,EL150800460618,45,8C(25%)-3.6C,702.0,702.0,0,701,0.881,False,False,False,False,True,ok
+batch1_c43,batch1_c43,batch1,43,EL150800460636,46,8C(25%)-3.6C,651.0,651.0,0,650,0.881,False,False,False,False,True,ok
+batch1_c44,batch1_c44,batch1,44,EL150800460485,47,8C(35%)-3.6C,616.0,616.0,0,615,0.882,False,False,False,False,True,ok
+batch1_c45,batch1_c45,batch1,45,EL150800460656,48,8C(35%)-3.6C,599.0,599.0,0,598,0.882,False,False,False,False,True,ok
+batch2_c00,batch2_c00,batch2,0,el150800460518,9,1C(4%)-6C,300.0,300.0,0,326,0.828,False,False,False,False,True,ok
+batch2_c01,batch2_c01,batch2,1,el150800460605,10,2C(10%)-6C,148.0,148.0,0,170,0.829,False,False,False,False,True,ok
+batch2_c02,batch2_c02,batch2,2,el150800460602,11,2C(2%)-5C,438.0,438.0,0,464,0.827,False,False,False,False,True,ok
+batch2_c03,batch2_c03,batch2,3,el150800460673,12,2C(7%)-5.5C,335.0,335.0,0,361,0.828,False,False,False,False,True,ok
+batch2_c04,batch2_c04,batch2,4,el150800460655,13,3.6C(22%)-5.5C,444.0,444.0,0,471,0.827,False,False,False,False,True,ok
+batch2_c05,batch2_c05,batch2,5,el150800460635,14,3.6C(2%)-4.85C,480.0,480.0,0,507,0.827,False,False,False,False,True,ok
+batch2_c06,batch2_c06,batch2,6,el150800460634,15,3.6C(30%)-6C,511.0,511.0,0,545,0.828,False,False,False,False,True,ok
+batch2_c07,batch1_c00,batch2,7,EL150800460514,1,3.6C(80%)-3.6C,663.0,1852.0,1189,662,0.884,False,False,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch2_c08,batch1_c01,batch2,8,EL150800460486,2,3.6C(80%)-3.6C,982.0,2160.0,1178,981,0.88,False,False,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch2_c09,batch1_c02,batch2,9,EL150800460623,3,3.6C(80%)-3.6C,1061.0,2237.0,1176,1060,0.881,False,False,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch2_c10,batch2_c10,batch2,10,el150800460451,16,3.6C(9%)-5C,561.0,561.0,0,596,0.829,False,False,False,False,True,ok
+batch2_c11,batch2_c11,batch2,11,el150800460466,27,4C(13%)-5C,477.0,477.0,0,505,0.827,False,False,False,False,True,ok
+batch2_c12,batch2_c12,batch2,12,el150800460510,28,4C(31%)-5,458.0,458.0,0,491,0.828,False,False,False,False,True,ok
+batch2_c13,batch2_c13,batch2,13,el150800463208,29,4C(40%)-6C,483.0,483.0,0,520,0.827,False,False,False,False,True,ok
+batch2_c14,batch2_c14,batch2,14,el150800460449,30,4C(4%)-4.85C,485.0,485.0,0,509,0.828,False,False,False,False,True,ok
+batch2_c15,batch1_c03,batch2,15,EL150800464977,5,4C(80%)-4C,209.0,1434.0,1225,208,0.88,False,False,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch2_c16,batch1_c04,batch2,16,EL150800464865,6,4C(80%)-4C,483.0,1709.0,1226,482,0.88,False,False,False,True,True,one half of a battery split over batch1 + batch2 (joined)
+batch2_c17,batch2_c17,batch2,17,el150800460478,17,4.4C(24%)-5C,494.0,494.0,0,525,0.827,False,False,False,False,True,ok
+batch2_c18,batch2_c18,batch2,18,el150800460480,18,4.4C(47%)-5.5C,487.0,487.0,0,523,0.826,False,False,False,False,True,ok
+batch2_c19,batch2_c19,batch2,19,el150800440551,19,4.4C(55%)-6C,461.0,461.0,0,489,0.827,False,False,False,False,True,ok
+batch2_c20,batch2_c20,batch2,20,el150800460652,20,4.4C(8%)-4.85C,502.0,502.0,0,531,0.829,False,False,False,False,True,ok
+batch2_c21,batch2_c21,batch2,21,el150800460603,21,4.65C(19%)-4.85C,489.0,489.0,0,520,0.828,False,False,False,False,True,ok
+batch2_c22,batch2_c22,batch2,22,el150800463245,22,4.65C(44%)-5C,513.0,513.0,0,540,0.829,False,False,False,False,True,ok
+batch2_c23,batch2_c23,batch2,23,el150800460501,23,4.65C(69%)-6C,527.0,527.0,0,562,0.828,False,False,False,False,True,ok
+batch2_c24,batch2_c24,batch2,24,el150800460597,4,4.8C(80%)-4.8C,495.0,495.0,0,524,0.828,False,False,False,False,True,ok
+batch2_c25,batch2_c25,batch2,25,el150800460611,7,4.8C(80%)-4.8C,461.0,461.0,0,487,0.828,False,False,False,False,True,ok
+batch2_c26,batch2_c26,batch2,26,el150800460596,8,4.8C(80%)-4.8C,471.0,471.0,0,498,0.828,False,False,False,False,True,ok
+batch2_c27,batch2_c27,batch2,27,el150800460614,24,4.9C(27%)-4.75C,468.0,468.0,0,495,0.828,False,False,False,False,True,ok
+batch2_c28,batch2_c28,batch2,28,el150800460610,25,4.9C(61%)-4.5C,509.0,509.0,0,541,0.829,False,False,False,False,True,ok
+batch2_c29,batch2_c29,batch2,29,el150800460604,26,4.9C(69%)-4.25C,498.0,498.0,0,522,0.829,False,False,False,False,True,ok
+batch2_c30,batch2_c30,batch2,30,el150800460527,31,5.2C(10%)-4.75C,481.0,481.0,0,507,0.829,False,False,False,False,True,ok
+batch2_c31,batch2_c31,batch2,31,el150800460608,32,5.2C(37%)-4.5C,492.0,492.0,0,519,0.828,False,False,False,False,True,ok
+batch2_c32,batch2_c32,batch2,32,el150800460631,33,5.2C(50%)-4.25C,519.0,519.0,0,544,0.829,False,False,False,False,True,ok
+batch2_c33,batch2_c33,batch2,33,el150800460641,34,5.2C(58%)-4C,520.0,520.0,0,546,0.828,False,False,False,False,True,ok
+batch2_c34,batch2_c34,batch2,34,el150800460492,35,5.2C(66%)-3.5C,499.0,499.0,0,526,0.829,False,False,False,False,True,ok
+batch2_c35,batch2_c35,batch2,35,el150800460628,36,5.2C(71%)-3C,463.0,463.0,0,486,0.827,False,False,False,False,True,ok
+batch2_c36,batch2_c36,batch2,36,el150800460528,37,5.6C(25%)-4.5C,535.0,535.0,0,560,0.829,False,False,False,False,True,ok
+batch2_c37,batch2_c37,batch2,37,el150800460511,38,5.6C(38%)-4.25C,478.0,478.0,0,502,0.829,False,False,False,False,True,ok
+batch2_c38,batch2_c38,batch2,38,el150800460649,39,5.6C(47%)-4C,465.0,465.0,0,487,0.828,False,False,False,False,True,ok
+batch2_c39,batch2_c39,batch2,39,el150800460627,40,5.6C(58%)-3.5C,459.0,459.0,0,480,0.83,False,False,False,False,True,ok
+batch2_c40,batch2_c40,batch2,40,el150800460526,41,5.6C(5%)-4.75C,499.0,499.0,0,530,0.828,False,False,False,False,True,ok
+batch2_c41,batch2_c41,batch2,41,el150800460513,42,5.6C(65%)-3C,429.0,429.0,0,452,0.829,False,False,False,False,True,ok
+batch2_c42,batch2_c42,batch2,42,el150800460473,43,6C(20%)-4.5C,466.0,466.0,0,492,0.828,False,False,False,False,True,ok
+batch2_c43,batch2_c43,batch2,43,el150800460498,44,6C(31%)-4.25C,462.0,462.0,0,487,0.828,False,False,False,False,True,ok
+batch2_c44,batch2_c44,batch2,44,el150800460474,45,6C(40%)-4C,457.0,457.0,0,479,0.828,False,False,False,False,True,ok
+batch2_c45,batch2_c45,batch2,45,el150800460613,46,6C(4%)-4.75C,487.0,487.0,0,514,0.827,False,False,False,False,True,ok
+batch2_c46,batch2_c46,batch2,46,el150800460678,47,6C(52%)-3.5C,429.0,429.0,0,449,0.83,False,False,False,False,True,ok
+batch2_c47,batch2_c47,batch2,47,el150800460599,48,6C(60%)-3C,713.0,713.0,0,745,0.828,False,False,False,False,True,ok
+batch3_c00,batch3_c00,batch3,0,el150800737329,10,5C(67%)-4C-newstructure,1009.0,1009.0,0,1008,0.881,False,False,False,False,True,ok
+batch3_c01,batch3_c01,batch3,1,el150800737313,11,5.3C(54%)-4C-newstructure,1063.0,1063.0,0,1062,0.881,False,False,False,False,True,ok
+batch3_c02,batch3_c02,batch3,2,el150800737294,12,5.6C(19%)-4.6C-newstructure,1267.0,1267.0,0,1266,0.881,False,False,False,False,True,ok
+batch3_c03,batch3_c03,batch3,3,el150800737280,13,5.6C(36%)-4.3C-newstructure,1115.0,1115.0,0,1114,0.881,False,False,False,False,True,ok
+batch3_c04,batch3_c04,batch3,4,el150800739476,14,5.6C(19%)-4.6C-newstructure,1048.0,1048.0,0,1047,0.881,False,False,False,False,True,ok
+batch3_c05,batch3_c05,batch3,5,el150800737213,15,5.6C(36%)-4.3C-newstructure,828.0,828.0,0,827,0.882,False,False,False,False,True,ok
+batch3_c06,batch3_c06,batch3,6,el150800737229,16,3.7C(31%)-5.9C-newstructure,667.0,667.0,0,666,0.881,False,False,False,False,True,ok
+batch3_c07,batch3_c07,batch3,7,el150800737307,17,4.8C(80%)-4.8C-newstructure,1836.0,1836.0,0,1835,0.881,False,False,False,False,True,ok
+batch3_c08,batch3_c08,batch3,8,el150800737233,18,5C(67%)-4C-newstructure,828.0,828.0,0,827,0.882,False,False,False,False,True,ok
+batch3_c09,batch3_c09,batch3,9,el150800737270,19,5.3C(54%)-4C-newstructure,1039.0,1039.0,0,1038,0.881,False,False,False,False,True,ok
+batch3_c10,batch3_c10,batch3,10,el150800737277,1,4.8C(80%)-4.8C-newstructure,1078.0,1078.0,0,1077,0.881,False,False,False,False,True,ok
+batch3_c11,batch3_c11,batch3,11,el150800737276,20,5.6C(19%)-4.6C-newstructure,817.0,817.0,0,816,0.882,False,False,False,False,True,ok
+batch3_c12,batch3_c12,batch3,12,el150800737314,21,5.6C(36%)-4.3C-newstructure,932.0,932.0,0,931,0.882,False,False,False,False,True,ok
+batch3_c13,batch3_c13,batch3,13,el150800737319,22,5.6C(19%)-4.6C-newstructure,816.0,816.0,0,815,0.881,False,False,False,False,True,ok
+batch3_c14,batch3_c14,batch3,14,el150800737387,23,5.6C(36%)-4.3C-newstructure,858.0,858.0,0,857,0.882,False,False,False,False,True,ok
+batch3_c15,batch3_c15,batch3,15,el150800737386,24,5.9C(15%)-4.6C-newstructure,876.0,876.0,0,875,0.881,False,False,False,False,True,ok
+batch3_c16,batch3_c16,batch3,16,el150800737345,25,4.8C(80%)-4.8C-newstructure,1638.0,1638.0,0,1637,0.88,False,False,False,False,True,ok
+batch3_c17,batch3_c17,batch3,17,el150800737378,27,5.3C(54%)-4C-newstructure,1315.0,1315.0,0,1314,0.881,False,False,False,False,True,ok
+batch3_c18,batch3_c18,batch3,18,el150800737274,28,5.6C(19%)-4.6C-newstructure,1146.0,1146.0,0,1145,0.88,False,False,False,False,True,ok
+batch3_c19,batch3_c19,batch3,19,el150800737275,29,5.6C(36%)-4.3C-newstructure,1155.0,1155.0,0,1154,0.88,False,False,False,False,True,ok
+batch3_c20,batch3_c20,batch3,20,el150800737315,2,5C(67%)-4C-newstructure,813.0,813.0,0,812,0.881,False,False,False,False,True,ok
+batch3_c21,batch3_c21,batch3,21,el150800737366,30,3.7C(31%)-5.9C-newstructure,772.0,772.0,0,771,0.881,False,False,False,False,True,ok
+batch3_c22,batch3_c22,batch3,22,el150800737285,32,5.9C(60%)-3.1C-newstructure,1002.0,1002.0,0,1001,0.883,False,False,False,False,True,ok
+batch3_c23,batch3_c23,batch3,23,el150800737299,33,4.8C(80%)-4.8C-newstructure,,,0,2189,0.937,True,True,False,False,False,no cycle_life (never reached 0.88 Ah)
+batch3_c24,batch3_c24,batch3,24,el150800737368,34,5C(67%)-4C-newstructure,825.0,825.0,0,824,0.881,False,False,False,False,True,ok
+batch3_c25,batch3_c25,batch3,25,el150800737259,35,5.3C(54%)-4C-newstructure,989.0,989.0,0,988,0.883,False,False,False,False,True,ok
+batch3_c26,batch3_c26,batch3,26,el150800737287,36,5.6C(19%)-4.6C-newstructure,1028.0,1028.0,0,1027,0.881,False,False,False,False,True,ok
+batch3_c27,batch3_c27,batch3,27,el150800737251,37,5.6C(36%)-4.3C-newstructure,850.0,850.0,0,849,0.881,False,False,False,False,True,ok
+batch3_c28,batch3_c28,batch3,28,el150800737234,38,3.7C(31%)-5.9C-newstructure,541.0,541.0,0,540,0.881,False,False,False,False,True,ok
+batch3_c29,batch3_c29,batch3,29,el150800737320,39,5.9C(15%)-4.6C-newstructure,858.0,858.0,0,857,0.881,False,False,False,False,True,ok
+batch3_c30,batch3_c30,batch3,30,EL150800737380,3,5.3C(54%)-4C-newstructure,935.0,935.0,0,934,0.881,False,False,False,False,True,ok
+batch3_c31,batch3_c31,batch3,31,el150800737279,40,5.9C(60%)-3.1C-newstructure,731.0,731.0,0,730,0.882,False,False,False,False,True,ok
+batch3_c32,batch3_c32,batch3,32,el150800737297,41,4.8C(80%)-4.8C-newstructure,,,0,2237,0.974,True,True,False,False,False,no cycle_life (never reached 0.88 Ah)
+batch3_c33,batch3_c33,batch3,33,el150800737304,42,5C(67%)-4C-newstructure,1284.0,1284.0,0,1283,0.882,False,False,False,False,True,ok
+batch3_c34,batch3_c34,batch3,34,el150800737350,43,5.3C(54%)-4C-newstructure,1158.0,1158.0,0,1157,0.881,False,False,False,False,True,ok
+batch3_c35,batch3_c35,batch3,35,el150800739477,44,5.6C(19%)-4.6C-newstructure,1093.0,1093.0,0,1092,0.881,False,False,False,False,True,ok
+batch3_c36,batch3_c36,batch3,36,el150800737365,45,5.6C(36%)-4.3C-newstructure,923.0,923.0,0,922,0.882,False,False,False,False,True,ok
+batch3_c37,batch3_c37,batch3,37,el150800737364,46,4.8C(80%)-4.8C-newstructure,1390.0,1390.0,0,1389,0.881,False,False,False,False,True,ok
+batch3_c38,batch3_c38,batch3,38,el150800737334,47,5C(67%)-4C-newstructure,1935.0,1935.0,0,1934,0.88,False,False,False,False,True,ok
+batch3_c39,batch3_c39,batch3,39,el150800737361,48,5.3C(54%)-4C-newstructure,1156.0,1156.0,0,1155,0.882,False,False,False,False,True,ok
+batch3_c40,batch3_c40,batch3,40,el150800737390,4,5.6C(19%)-4.6C-newstructure,796.0,796.0,0,795,0.882,False,False,False,False,True,ok
+batch3_c41,batch3_c41,batch3,41,el150800739495,5,5.6C(36%)-4.3C-newstructure,786.0,786.0,0,785,0.882,False,False,False,False,True,ok
+batch3_c42,batch3_c42,batch3,42,el150800737377,6,4.8C(80%)-4.8C-newstructure,1642.0,1642.0,0,1641,0.881,False,False,False,False,True,ok
+batch3_c43,batch3_c43,batch3,43,el150800737367,7,5C(67%)-4C-newstructure,1046.0,1046.0,0,1045,0.882,False,False,False,False,True,ok
+batch3_c44,batch3_c44,batch3,44,el150800737369,8,5.3C(54%)-4C-newstructure,940.0,940.0,0,939,0.882,False,False,False,False,True,ok
+batch3_c45,batch3_c45,batch3,45,el150800739484,9,4.8C(80%)-4.8C-newstructure,1801.0,1801.0,0,1800,0.881,False,False,False,False,True,ok
