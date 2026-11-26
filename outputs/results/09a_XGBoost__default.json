@@ -1,0 +1,9 @@
+{
+  "model": "09a XGBoost (default)",
+  "n_features": 26,
+  "RMSE": 161.6,
+  "RMSE_sd": 34.19,
+  "MAE": 89.66,
+  "R2": 0.8119,
+  "fit_seconds": 0.37
+}

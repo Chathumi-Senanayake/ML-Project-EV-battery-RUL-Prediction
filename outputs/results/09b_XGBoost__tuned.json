@@ -1,0 +1,9 @@
+{
+  "model": "09b XGBoost (tuned)",
+  "n_features": 26,
+  "RMSE": 130.52,
+  "RMSE_sd": 43.42,
+  "MAE": 78.58,
+  "R2": 0.8687,
+  "fit_seconds": 0.95
+}
