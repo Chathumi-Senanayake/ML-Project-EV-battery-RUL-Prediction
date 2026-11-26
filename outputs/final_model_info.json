@@ -1,0 +1,43 @@
+{
+  "model": "VotingRegressor(SVR + XGBoost)",
+  "features": [
+    "dQ_logvar",
+    "peak_height",
+    "QD_slope_since10",
+    "QD_now",
+    "peak_shift",
+    "chargetime_change",
+    "chargetime_now",
+    "peak_voltage",
+    "dQ_skew",
+    "dQ_kurt",
+    "QD_curvature",
+    "coulombic_eff",
+    "cycle_age",
+    "IR_change",
+    "IR_slope_last50",
+    "IR_now",
+    "Tmax_change",
+    "T_range",
+    "Tmax_now",
+    "Tavg_now",
+    "C2",
+    "Tmin_now",
+    "C1",
+    "Q1",
+    "IR_min",
+    "C_avg"
+  ],
+  "target": "RUL",
+  "trained_on": "dev: 8233 rows / 102 batteries",
+  "cv_rmse_dev": 123.9,
+  "test": {
+    "RMSE": 86.443,
+    "MAE": 62.042,
+    "R2": 0.959
+  },
+  "versions": {
+    "sklearn": "1.9.1",
+    "xgboost": "3.2.0"
+  }
+}

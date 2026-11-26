@@ -1,0 +1,9 @@
+{
+  "model": "10a Ensemble (SVR + XGBoost)",
+  "n_features": 26,
+  "RMSE": 123.93,
+  "RMSE_sd": 45.46,
+  "MAE": 77.92,
+  "R2": 0.8793,
+  "fit_seconds": 1.53
+}
