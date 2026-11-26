@@ -1,0 +1,9 @@
+{
+  "model": "07b SVR (tuned)",
+  "n_features": 26,
+  "RMSE": 129.56,
+  "RMSE_sd": 44.33,
+  "MAE": 85.36,
+  "R2": 0.8703,
+  "fit_seconds": 1.53
+}

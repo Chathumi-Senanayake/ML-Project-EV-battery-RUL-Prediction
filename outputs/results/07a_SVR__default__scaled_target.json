@@ -1,0 +1,9 @@
+{
+  "model": "07a SVR (default, scaled target)",
+  "n_features": 26,
+  "RMSE": 142.49,
+  "RMSE_sd": 46.97,
+  "MAE": 94.29,
+  "R2": 0.8447,
+  "fit_seconds": 0.68
+}
