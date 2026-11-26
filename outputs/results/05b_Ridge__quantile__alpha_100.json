@@ -1,0 +1,9 @@
+{
+  "model": "05b Ridge (quantile, alpha=100)",
+  "n_features": 26,
+  "RMSE": 192.15,
+  "RMSE_sd": 30.63,
+  "MAE": 138.27,
+  "R2": 0.7408,
+  "fit_seconds": 0.09
+}

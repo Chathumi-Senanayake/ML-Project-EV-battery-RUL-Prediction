@@ -1,0 +1,9 @@
+{
+  "model": "05a Linear Regression",
+  "n_features": 26,
+  "RMSE": 197.04,
+  "RMSE_sd": 57.48,
+  "MAE": 141.58,
+  "R2": 0.7093,
+  "fit_seconds": 0.02
+}
