@@ -30,8 +30,19 @@ After cleaning: **128 batteries**, **10,273 samples** (every 10 cycles from cycl
 | `04_modelling` | Cross-validation setup and baseline |
 | `05` - `09` | Linear/Ridge, Random Forest, SVR, Gradient Boosting, XGBoost (tuned with the same CV) |
 | `10_final_comparison` | Model comparison, ensemble, checks, final test, saved model |
+| `11_baselines_ablation_safety` | Extra checks after the final test, **dev CV only (test set not touched)**: stronger baselines, feature-group ablation, over-estimation metrics, clip / smoothing / log-target ideas |
+| `12_history_features_repeated_cv` | Dev CV only (test set not touched): history features (early-life, lag, rolling, difference) judged on 3 random fold splits; no consistent gain, so the final model is unchanged |
 
 `model_utils.py` gives every model notebook the same data, folds and scoring.
+
+## Extra checks (notebook 11, dev CV only)
+
+The test set was used once in notebook 10, so notebook 11 never touches it; every number below is 5-fold GroupKFold on the 102 dev batteries.
+
+- **Stronger baselines:** "median life − cycle" RMSE 402.7 and a 3-feature linear model RMSE 240.6, against 124.9 for the ensemble, so the gain is not due to a weak baseline.
+- **Ablation:** the dQ-curve features (RMSE 124.9 → 143.5 when removed) and capacity features (→ 139.3) matter most. Removing IR features gives 121.0, which is within the ±45 fold spread, so it is not used to change the model.
+- **Clip predictions at 0:** removes 63 negative predictions with no change in RMSE.
+- **Did not help:** smoothing a battery's predicted life over earlier checkpoints (RMSE 156) and equal battery weights (130). A log target gives worse overall RMSE (131.0) but much lower end-of-life error (RUL < 100: RMSE 30 → 10).
 
 ## Run it
 
