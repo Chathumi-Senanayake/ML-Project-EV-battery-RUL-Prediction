@@ -32,6 +32,7 @@ After cleaning: **128 batteries**, **10,273 samples** (every 10 cycles from cycl
 | `10_final_comparison` | Model comparison, ensemble, checks, final test, saved model |
 | `11_baselines_ablation_safety` | Extra checks after the final test, **dev CV only (test set not touched)**: stronger baselines, feature-group ablation, over-estimation metrics, clip / smoothing / log-target ideas |
 | `12_history_features_repeated_cv` | Dev CV only (test set not touched): history features (early-life, lag, rolling, difference) judged on 3 random fold splits; no consistent gain, so the final model is unchanged |
+| `13_learning_curves` | Dev CV only (test set not touched): final model trained on 20% to 100% of the training batteries; validation error falls from 225.6 to 124.8 cycles and is still falling, so more batteries would help |
 
 `model_utils.py` gives every model notebook the same data, folds and scoring.
 
